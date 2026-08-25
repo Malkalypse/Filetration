@@ -1,0 +1,12 @@
+{
+  "FileSizeUnder": 50000,
+  "FolderMaxItems": 8,
+  "IncludeFolders": false,
+  "SkipFiles": ["_fileindex.txt", "skip.txt"],
+  "SkipFilesWithPrefix": ["._"],
+  "SkipFolders": ["skip_this_folder"],
+  "SkipFoldersWithPrefix": ["_"],
+  "SkipHidden": true,
+  "SkipPatterns": ["*.log", "*.tmp", "__*__", "__*__.*"],
+  "SkipTopLevelFolders": [".git", "_temp"]
+}

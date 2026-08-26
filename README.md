@@ -430,7 +430,7 @@ Skip files or folders that
 - or have base names that both begin and end with `__`, with or without an extension
 <hr>
 
-#### `"SkipTheseTopLevelFolders": [".git", "_temp"]`
+#### `"SkipTopLevelFolders": [".git", "_temp"]`
 Skip the contents of `.git` and `_temp` folders in the base directory
 
 <hr>
